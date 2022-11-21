@@ -7,5 +7,5 @@ Actually, you can just skip most of it though and go straight into **Basic Layou
 
 # Navigation
 
-[Basic Jetpack Compose Writeup] ()
+[Basic Jetpack Compose Writeup] (https://github.com/addam01/ComposeTutorial/wiki/Basic-Compose-Writeup-Notes)
 
