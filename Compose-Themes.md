@@ -91,3 +91,9 @@ val text = buildAnnotatedString {
   }
 }
 ```
+
+### Using Styles resource instead of MaterialTheme
+Interop Theme
+- The `MaterialTheme` overrides the theme in your `Style` resource.
+- To reuse your View system Material Design Components (MDC) theme in Compose, you can use `compose-theme-adapter` from `com.google.android.material:compose-theme-adapter`.
+- Replace the `MaterialTheme` with `MdcTheme` which will use the styles from `Style.xml`
