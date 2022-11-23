@@ -132,5 +132,6 @@ fun ConstraintLayoutContent() {
 
 `Text`
 
-- Reference
+### Reference
 [Constraint Layout](https://developer.android.com/jetpack/compose/layouts/constraintlayout)
+[Row and Column](https://levelup.gitconnected.com/jetpack-compose-columns-and-rows-d8ef19a0cef)
