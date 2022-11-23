@@ -15,6 +15,31 @@ Column(
     }
 ```
 
+### Scaffold
+- It allows you to implement a UI with the basic Material Design layout structure.
+- Has prebuilt placement for `TopAppBar`, `BottomAppBar`, `FloatingActionButton`, `Drawer`, and `Content`.
+- `Content` is the body of the UI.
+- Example = 
+```kotlin
+@Composable
+fun ScaffoldDemo() {
+    val materialBlue700= Color(0xFF1976D2)
+    val scaffoldState = rememberScaffoldState(rememberDrawerState(DrawerValue.Open))
+    Scaffold(
+            scaffoldState = scaffoldState,
+            topBar = { TopAppBar(title = {Text("TopAppBar")},backgroundColor = materialBlue700)  },
+            floatingActionButtonPosition = FabPosition.End,
+            floatingActionButton = { FloatingActionButton(onClick = {}){
+                Text("X")
+            } },
+            drawerContent = { Text(text = "drawerContent") },
+            content = { Text("BodyContent") },
+            bottomBar = { BottomAppBar(backgroundColor = materialBlue700) { Text("BottomAppBar") } }
+    )
+}
+```
+
+
 ### Column
 - Arrange compose child widgets function in a vertical orientation.
 - XML = 
